@@ -1,13 +1,13 @@
 {
   "image": "ghcr.io/runlix/sabnzbd",
   "version": "5.2.0",
-  "sha": "0b0a4d039144d9d7f0b32eac47f0d912942278cb",
-  "short_sha": "0b0a4d0",
-  "published_at": "2026-12-15T03:09:17Z",
+  "sha": "19a50ddcd5ec98e64af8607e1c274056f6f90cac",
+  "short_sha": "19a50dd",
+  "published_at": "2026-12-19T06:01:35Z",
   "manifests": [
     {
       "tag": "4.5.5-debug",
-      "digest": "sha256:f916d52d38e9b7de8bbd7876d0f988c074d2a184a12cc91d9cdde07a3b730e21",
+      "digest": "sha256:5c895464a6169c7a4520421a75abb1b1815b3decb2d44c08aff8ff6eef58e333",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -15,7 +15,7 @@
     },
     {
       "tag": "4.5.5-stable",
-      "digest": "sha256:e9ef16940aa315e7df9411f3bf58c8572dd22435347621bc8e02f3f74097197f",
+      "digest": "sha256:511d456adae8df9d646778bce22d7697b0529c899080bf10d229c408051561fa",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
